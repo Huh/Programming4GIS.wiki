@@ -1,4 +1,0 @@
-- Home
-  - Vector Data
-  - Raster Data
-  - Visualization
